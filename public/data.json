@@ -1,0 +1,327 @@
+[
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": true,
+      "video": true,
+      "infrastructure": true,
+      "headset": false
+    },
+    "title": "UC Theory Fundamentals",
+    "description": "Get a better understanding of the fundamental technologies and principles on which Poly UC solutions operate.",
+    "image": "./images/uctfnd.jpg",
+    "code": "UCTFND",
+    "duration": "6 Hours",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-UCTFND_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/ledetail/UCTFND/latestversion",
+    "level": "specialist",
+    "examData": {
+      "title": "UC Theory Fundamentals",
+      "id": "UCTFND-EX",
+      "proctored": "No",
+      "questionsAmount": 40,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-UCTFND-EX_WEB",
+      "blueprintLink": "./documents/UCTFND_EX_Exam_Blueprint_v1.0.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": true,
+      "video": true,
+      "infrastructure": true,
+      "headset": false
+    },
+    "title": "UC Theory Intermediate",
+    "description": "The UC Theory Intermediate course builds on the Fundamentals course and covers topics such as audio and video, IP networking, SIP & H.323, Cloud Technology and many other technology concepts.",
+    "image": "./images/uctint.jpg",
+    "code": "UCTINT",
+    "duration": "1 Hour",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-UCTINT_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-UCTINT_WEB",
+    "level": "professional",
+    "examData": {
+      "title": "UC Theory Intermediate",
+      "id": "UCTINT-EX",
+      "proctored": "Yes",
+      "questionsAmount": 30,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-UCTINT-EX_WEB",
+      "blueprintLink": "./documents/UCTINT_ALPHA_EX_Exam_Blueprint.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": true,
+      "video": false,
+      "infrastructure": false,
+      "headset": false
+    },
+    "title": "Poly Voice Fundamentals",
+    "description": "Get an introduction to Poly voice endpoints and learn how to successfully deploy them in an office environment.",
+    "image": "./images/vocfnd.jpg",
+    "code": "VOCFND",
+    "duration": "30 Minutes",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VOCFND_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VOCFND_WEB",
+    "level": "specialist",
+    "examData": {
+      "title": "Poly Voice Fundamentals Exam",
+      "id": "VOCFND-EX\t",
+      "proctored": "No",
+      "questionsAmount": 40,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VOCFND-EX_WEB",
+      "blueprintLink": "./documents/VOCFND_EX_Exam_Blueprint_v0.1.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": true,
+      "video": false,
+      "infrastructure": false,
+      "headset": false
+    },
+    "title": "Poly Voice Intermediate",
+    "description": "Continue to expand your knowledge about Poly Voice Endpoints and learn more about Poly Voice Solutions such as VVX, Poly Trio and CCX phones.",
+    "image": "./images/vocint.jpg",
+    "code": "VOCINT1",
+    "duration": "4 Hours",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/ledetail/VOCINT1",
+    "partnerLink": "/Saba/Web_spf/HPI/common/ledetail/VOCINT1",
+    "level": "professional",
+    "examData": {
+      "title": "Poly Voice Intermediate",
+      "id": "VOCINT-EX",
+      "proctored": "Yes",
+      "questionsAmount": 50,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VOCINT-EX_WEB",
+      "blueprintLink": "./documents/VOCINT_EX_Exam_Blueprint_v0.1.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": false,
+      "video": true,
+      "infrastructure": false,
+      "headset": false
+    },
+    "title": "Poly Video Fundamentals",
+    "description": "Get an introduction to Poly voice endpoints and learn how to successfully deploy them in an office environment.",
+    "image": "./images/vidfnd.jpg",
+    "code": "VIDFND",
+    "duration": "1.5 Hours",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VIDFND_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VIDFND_WEB",
+    "level": "specialist",
+    "examData": {
+      "title": "Poly Video Fundamentals Exam",
+      "id": "VIDFND-EX",
+      "proctored": "No",
+      "questionsAmount": 40,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VIDFND-EX_WEB",
+      "blueprintLink": "./documents/VIDFND_EX_Exam_Blueprint_v1.0.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": false,
+      "video": true,
+      "infrastructure": false,
+      "headset": false
+    },
+    "title": "Poly Video Intermediate eLearning",
+    "description": "This course is an in-depth technical e-learning course, designed to provide practical instruction and technology theory overview to address the verious technical aspects Poly OS devices and USB video devices.",
+    "image": "./images/vidint.jpg",
+    "code": "VIDINTE",
+    "duration": "1 Hour",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VIDINTE_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VIDINTE_WEB",
+    "level": "professional",
+    "examData": {
+      "title": "Poly Video Intermediate Exam",
+      "id": "VIDINT-EX",
+      "proctored": "Yes",
+      "questionsAmount": 50,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-VIDINT-EX_WEB",
+      "blueprintLink": "./documents/VIDINT_EX_Exam_Blueprint_v0.1.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": false,
+      "video": false,
+      "infrastructure": true,
+      "headset": false
+    },
+    "title": "Poly Infrastructure Fundamentals",
+    "description": "This course is designed to provide support staff with the basic skills and knowledge required to manage and operate the core collaboration infrastructure components.",
+    "image": "./images/inffnd.jpg",
+    "code": "INFFND",
+    "duration": "1 Hour",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-INFFND_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-INFFND_WEB",
+    "level": "specialist",
+    "examData": {
+      "title": "Poly Infrastructure Fundamentals Exam",
+      "id": "INFFND-EX\t",
+      "proctored": "No",
+      "questionsAmount": 40,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-INFFND-EX_WEB",
+      "blueprintLink": "./documents/INFFND_EX_Exam_Blueprint_v1.0.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": false,
+      "video": false,
+      "infrastructure": true,
+      "headset": false
+    },
+    "title": "Poly Infrastructure Intermediate",
+    "description": "This class is an in-depth technical instructor-led training course, designed to provide practical instruction on aspects of installing, configuring and troubleshooting Polycom Clariti infrastructure solutions. ",
+    "image": "./images/infint.jpg",
+    "code": "INFINT1",
+    "duration": "4 Hours",
+    "type": "Virtual Instructor-Led",
+    "link": "/Saba/Web_spf/HPI/common/ledetail/INFINT1",
+    "partnerLink": "/Saba/Web_spf/HPI/common/ledetail/VOCINT1",
+    "level": "professional",
+    "examData": {
+      "title": "Poly Infrastructure Intermediate Exam",
+      "id": "INFINT1-EX",
+      "proctored": "Yes",
+      "questionsAmount": 50,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-INFINT1-EX_WEB",
+      "blueprintLink": "./documents/INFINT1_EX_Exam_Blueprint_v1.0.pdf"
+    }
+  },
+  {
+    "enrollmentType": "course",
+    "category": {
+      "voice": true,
+      "video": true,
+      "infrastructure": true,
+      "headset": false
+    },
+    "title": "Poly Infrastructure Professional",
+    "description": "Get familiar with Poly Infrastructure solutions such as RealPresence Resource Manager, Collaboration Server, and DMA Core and Edge, as well as the underlying technologies.",
+    "image": "./images/infadv.jpg",
+    "code": "INFRA-PRO",
+    "type": "Certification",
+    "link": "infrastructure#professional",
+    "level": "expert",
+    "examData": {}
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": true,
+      "video": true,
+      "infrastructure": true,
+      "headset": false
+    },
+    "title": "Poly Infrastructure Advanced",
+    "description": "Learn about implementing and configuring Poly Clariti Infrastructure solutions such as RealPresence Resource Manager, Collaboration Server, and DMA Core and Edge, as well as its underlying technologies.",
+    "image": "./images/infadv-ex.jpg",
+    "code": "INFADV",
+    "duration": "5 days",
+    "type": "Instructor-Led",
+    "link": "/Saba/Web_spf/HPI/common/ledetail/INFADV",
+    "partnerLink": "/Saba/Web_spf/HPI/common/ledetail/VOCINT1",
+    "level": "expert",
+    "examData": {
+      "title": "Poly Infrastructure Advanced Exam",
+      "id": "INFADV-EX",
+      "proctored": "Yes",
+      "questionsAmount": 50,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-INFADV-EX_WEB",
+      "blueprintLink": "./documents/INFADV_EX_Exam_Blueprint_v2.0.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": false,
+      "video": false,
+      "infrastructure": false,
+      "headset": true
+    },
+    "title": "Poly Headset Fundamentals",
+    "description": "This online learning experience is designed to introduce Poly Headset product families and some of their key features and functions.",
+    "image": "./images/hedfnd.jpg",
+    "code": "HEDFND",
+    "duration": "1 Hour",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-HEDFND_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-HEDFND_WEB",
+    "level": "specialist",
+    "examData": {
+      "title": "Poly Headset Fundamentals Exam",
+      "id": "HEDFND-EX",
+      "proctored": "No",
+      "questionsAmount": 40,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-0002059823",
+      "blueprintLink": "./documents/HEDFND_EX_Exam_Blueprint_v1.0.pdf"
+    }
+  },
+  {
+    "enrollmentType": "courseWithExam",
+    "category": {
+      "voice": true,
+      "video": true,
+      "infrastructure": false,
+      "headset": true
+    },
+    "title": "Poly Lens Fundamentals",
+    "description": "This course is designed to introduce Poly Lens and some of the key features and functions. The course will help you use basic features and identify the different users.",
+    "image": "./images/lenfnd.jpg",
+    "code": "LENFND",
+    "duration": "1 Hour",
+    "type": "E-learning",
+    "link": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-LENFND_WEB",
+    "partnerLink": "/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-LENFND_WEB",
+    "level": "specialist",
+    "examData": {
+      "title": "Poly Lens Fundamentals Exam\t",
+      "id": "LENFND-EX",
+      "proctored": "No",
+      "questionsAmount": 40,
+      "passPercent": "70%",
+      "duration": "1 Hour",
+      "link": "https://hpi.sabacloud.com/Saba/Web_spf/HPI/common/launchdeeplink/dowbt-LENFND-EX_WEB",
+      "blueprintLink": "./documents/LENFND_EX_Exam_Blueprint_v1.0.pdf"
+    }
+  }
+]
